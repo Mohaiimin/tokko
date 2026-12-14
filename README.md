@@ -6,23 +6,29 @@ Tokko keeps the first plan visible and measures the work added since. It reads l
 
 ## Install in one command
 
-Use Node.js 20.11+ with npm. Download **tokko-0.1.1.tgz** from the release, leave it compressed, then run the command for your system from the download folder. No Git checkout, execution policy change or agent configuration is required.
+With Node.js 20.11+ and npm installed, run one command from any folder. npm fetches the current main branch directly from GitHub. You do not need Git, a separate download or a GitHub release.
 
 **Windows PowerShell**
 
 ```powershell
-npm.cmd install --global --ignore-scripts --no-audit --no-fund .\tokko-0.1.1.tgz
+npm.cmd install --global --ignore-scripts https://codeload.github.com/Mohaiimin/tokko/tar.gz/refs/heads/main
 ```
 
-**Fedora**
+**Linux (Ubuntu, Debian, Fedora and other distributions)**
 
 ```bash
-npm install --global --prefix "$HOME/.local" --ignore-scripts --no-audit --no-fund ./tokko-0.1.1.tgz
+npm install --global --prefix "$HOME/.local" --ignore-scripts https://codeload.github.com/Mohaiimin/tokko/tar.gz/refs/heads/main
 ```
+
+On Linux, the command installs into your user account. If `tokko` is missing from your PATH, run `"$HOME/.local/bin/tokko" demo`. A compatible Node.js build and npm are required. The optional integrations also need compatible agent software.
 
 Run `tokko demo` to check it. PowerShell users can run `tokko.cmd demo` if scripts are restricted. See [setup, PATH and removal](docs/install.md). Tokko's core reads local logs and sends no telemetry.
 
 ![Tokko demo with three planned tasks, two added tasks, and 15,800 of 60,000 tokens attributed to additions](docs/tokko-demo.png)
+
+## Use Tokko in stock Codex
+
+The optional [Tokko status line](docs/footer.md) shows the displayed thread’s progress, tokens and estimated added usage directly in the stock Codex terminal. It needs the experimental Custom status line feature. For an on-demand `/tokko` panel use the separate client below.
 
 ## During an actual shell timer
 
@@ -89,10 +95,10 @@ For agents without task events, explicitly ask the agent to follow the project-r
 
 ## Local package
 
-The supplied tarball is for an isolated local directory. From a folder containing the artifact, run the following. Substitute `.\node_modules\.bin\tokko.cmd` on Windows.
+To install the packaged 0.1.2 preview directly, replace the GitHub URL above with the path to the downloaded .tgz archive. An alternative is an isolated local directory. From a folder containing the artifact, run the following. Substitute `.\node_modules\.bin\tokko.cmd` on Windows.
 
 ```sh
-npm install --offline --ignore-scripts --no-audit --no-fund ./tokko-0.1.1.tgz
+npm install --offline --ignore-scripts --no-audit --no-fund ./tokko-0.1.2.tgz
 ./node_modules/.bin/tokko demo
 npm uninstall --offline --no-audit --no-fund tokko
 ```

@@ -1,6 +1,6 @@
 {
   "name": "tokko",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Compare a coding agent's original plan with added work and locally reported tokens.",
   "type": "module",
   "license": "MIT",

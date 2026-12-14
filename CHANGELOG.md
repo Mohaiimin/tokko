@@ -2,6 +2,12 @@
 
 Tokko follows Semantic Versioning. During 0.x, incompatible CLI or schema changes increment the minor version. Patch versions correct compatible behavior.
 
+## 0.1.2 · 14 December 2026 · developer preview
+
+- Add an optional status line for stock Codex builds with custom status line support. Scope and token readings follow the displayed thread.
+- Document the shared Linux installation command, local archive option and PATH troubleshooting. Show direct GitHub installation for Windows and Linux.
+- Include the Claude plugin manifest in the source update.
+
 ## 0.1.1 · 14 December 2026 · developer preview
 
 - Install the packaged CLI from one command in Windows PowerShell or Fedora Bash. Installation needs Node.js and npm.

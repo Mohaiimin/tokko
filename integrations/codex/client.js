@@ -266,7 +266,7 @@ export function client(view, options = {}) {
       pump()
     }
   })
-  call('initialize', { clientInfo: { name: 'tokko', version: '0.1.1' } }, () => {
+  call('initialize', { clientInfo: { name: 'tokko', version: '0.1.2' } }, () => {
     send({ method: 'initialized', params: {} })
     call('thread/start', { cwd: process.cwd() }, (r) => {
       thread = r.thread.id

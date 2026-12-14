@@ -1,4 +1,4 @@
-# Developer preview 0.1.1
+# Developer preview 0.1.2
 
 ## Reproduce the release
 
@@ -18,7 +18,7 @@ npm pack --ignore-scripts
 Create a new folder beside the source. Run the following from there. Absolute package paths also work.
 
 ```sh
-npm install --offline --no-audit --no-fund --ignore-scripts ../tokko/tokko-0.1.1.tgz
+npm install --offline --no-audit --no-fund --ignore-scripts ../tokko/tokko-0.1.2.tgz
 ./node_modules/.bin/tokko demo
 ./node_modules/.bin/tokko doctor
 ./node_modules/.bin/tokko --file ../tokko/fixtures/settings.jsonl --json
@@ -31,7 +31,7 @@ The local delivery includes a source ZIP, a package and a Git bundle. Use the ZI
 
 ```sh
 git init -b main tokko
-git -C tokko fetch ../tokko.bundle refs/heads/main
+git -C tokko fetch ../tokko-0.1.2.bundle refs/heads/main
 git -C tokko merge --ff-only FETCH_HEAD
 ```
 
