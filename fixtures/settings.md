@@ -1,0 +1,3 @@
+- [ ] Build settings panel
+- [ ] Persist preferences
+- [ ] Verify keyboard controls

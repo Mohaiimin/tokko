@@ -1,0 +1,34 @@
+{
+  "name": "tokko",
+  "version": "0.1.1",
+  "description": "Compare a coding agent's original plan with added work and locally reported tokens.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20.11"
+  },
+  "bin": {
+    "tokko": "bin/tokko.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/tokko.js demo"
+  },
+  "files": [
+    "bin",
+    "src",
+    "integrations",
+    "skills/tokko/SKILL.md",
+    "fixtures/settings.jsonl",
+    "fixtures/settings.md",
+    "docs",
+    "CHANGELOG.md",
+    "tokko.cmd",
+    "test/*.test.js",
+    "test/*.py",
+    "scripts/benchmark.js",
+    "CONTRIBUTING.md",
+    "CHECKLIST.md"
+  ]
+}
